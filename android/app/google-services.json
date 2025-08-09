@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "814500860977",
+    "project_id": "cfpa-8df99",
+    "storage_bucket": "cfpa-8df99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814500860977:android:88df081eda3339c099b110",
+        "android_client_info": {
+          "package_name": "com.cfpa.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsLqk5fZJgU3shsTCh1Qc690xxCK4PuZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
